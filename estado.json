@@ -1,7 +1,35 @@
 {
-  "actualizado": "2026-12-18T21:13:37.399151+00:00",
-  "cantidad": 306,
+  "actualizado": "2026-12-22T11:44:13.283080+00:00",
+  "cantidad": 313,
   "estudios": [
+    {
+      "id": "9044a8f2d54558c3af689ac4505b78da4fc00c4a86ca7af2aac8b0514ac20462",
+      "titulo": "A Long-Term Extension Study for Participants With Gout who Complete the Treatment Period in a Phase 2 or Phase 3 Dotinurad Study",
+      "titulo_completo": "A Long-Term Extension Study for Participants With Gout who Complete the Treatment Period in a Phase 2 or Phase 3 Dotinurad Study",
+      "resumen": "Phase 3 Extension Study of Dotinurad in Gout",
+      "enfermedad": "Gout",
+      "estado": "No iniciado",
+      "fecha": "21/12/2026",
+      "fecha_iso": "2026-12-21T09:00:00+00:00",
+      "identificador": "2025-524882-25-00 [ FYU-981-CRYS-303 ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34778",
+      "descripcion": "<p><strong>Identificador:</strong> 2025-524882-25-00 [ FYU-981-CRYS-303 ]</p><p><strong>Fecha de autorización:</strong> 21/12/2026</p><p><strong>Resumen:</strong> Phase 3 Extension Study of Dotinurad in Gout</p><p><strong>Enfermedad investigada:</strong> Gout</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34778\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
+    {
+      "id": "51a717af2823b387fa53eb5273cfbf75433a2a96a96a4e341b6a53f0336cf5ed",
+      "titulo": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Investigate the Efficacy, Safety, and Tolerability of DYNE-251 Administered Intravenously in Ambulatory Male Participants 4 to 18 Years[...]",
+      "titulo_completo": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Investigate the Efficacy, Safety, and Tolerability of DYNE-251 Administered Intravenously in Ambulatory Male Participants 4 to 18 Years[...]",
+      "resumen": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Investigate the Efficacy, Safety, and Tolerability of DYNE-251 Administered Intravenously in Ambulatory Male Participants 4 to 18 Years[...]",
+      "enfermedad": "Duchenne Muscular Dystrophy",
+      "estado": "No iniciado",
+      "fecha": "18/12/2026",
+      "fecha_iso": "2026-12-18T09:00:00+00:00",
+      "identificador": "2025-524096-23-00 [ DYNE251-DMD-301 ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34773",
+      "descripcion": "<p><strong>Identificador:</strong> 2025-524096-23-00 [ DYNE251-DMD-301 ]</p><p><strong>Fecha de autorización:</strong> 18/12/2026</p><p><strong>Enfermedad investigada:</strong> Duchenne Muscular Dystrophy</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34773\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
     {
       "id": "4580e3e64b657f7c943943b54699ba1e9b7838e8d661f34b3c0248b50e17116e",
       "titulo": "A Long-Term Randomized, Double-Blind, Placebo-Controlled, Phase 3 Study to Evaluate the Efficacy and Safety of Multiple Maintenance Doses of Oral Once Daily Aleniglipron for Chronic Weight Management [...]",
@@ -15,6 +43,34 @@
       "fuente": "CTIS",
       "url": "https://reec.aemps.es/reec/public/list.html#est34763",
       "descripcion": "<p><strong>Identificador:</strong> 2026-526051-54-00 [ GSBR-1290-15 ]</p><p><strong>Fecha de autorización:</strong> 17/12/2026</p><p><strong>Resumen:</strong> Efficacy and Safety of Aleniglipron in Participants with Obesity or Overweight and T2DM</p><p><strong>Enfermedad investigada:</strong> Type 2 Diabetes MellitusObesityOverweight</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34763\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
+    {
+      "id": "a228a256d8009f13d4c543ae440751e5cac1010cb30a271fcfd529ae1986c08f",
+      "titulo": "A randomized, double-blind, placebo-controlled clinical trial to investigate the human monoclonal antibody NG004 in acute, incomplete cervical spinal cord injury (SCI) patients",
+      "titulo_completo": "A randomized, double-blind, placebo-controlled clinical trial to investigate the human monoclonal antibody NG004 in acute, incomplete cervical spinal cord injury (SCI) patients",
+      "resumen": "Acute Incomplete Cervical Spinal Cord Injury",
+      "enfermedad": "",
+      "estado": "No iniciado",
+      "fecha": "17/12/2026",
+      "fecha_iso": "2026-12-17T09:00:00+00:00",
+      "identificador": "2026-526089-26-00 [ NG004-SCI-002 ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34775",
+      "descripcion": "<p><strong>Identificador:</strong> 2026-526089-26-00 [ NG004-SCI-002 ]</p><p><strong>Fecha de autorización:</strong> 17/12/2026</p><p><strong>Resumen:</strong> Acute Incomplete Cervical Spinal Cord Injury</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34775\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
+    {
+      "id": "51fc05ea218b6a4a1f53e505878b2e862765d382393d7df442aa0a09d2a295f4",
+      "titulo": "A Phase IV, multicenter, randomized, open-label, parallel-group clinical trial to compare conventional versus targeted treatment strategies in patients with newly diagnosed systemic lupus erythematosu[...]",
+      "titulo_completo": "A Phase IV, multicenter, randomized, open-label, parallel-group clinical trial to compare conventional versus targeted treatment strategies in patients with newly diagnosed systemic lupus erythematosu[...]",
+      "resumen": "A Phase IV, multicenter, randomized, open-label, parallel-group clinical trial to compare conventional versus targeted treatment strategies in patients with newly diagnosed systemic lupus erythematosu[...]",
+      "enfermedad": "systemic lupus erythematosus",
+      "estado": "No iniciado",
+      "fecha": "17/12/2026",
+      "fecha_iso": "2026-12-17T09:00:00+00:00",
+      "identificador": "2025-524684-20-00 [ SELECt ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34774",
+      "descripcion": "<p><strong>Identificador:</strong> 2025-524684-20-00 [ SELECt ]</p><p><strong>Fecha de autorización:</strong> 17/12/2026</p><p><strong>Enfermedad investigada:</strong> systemic lupus erythematosus</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34774\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
       "id": "0d9ea031ba1adba8c4a376351a944ed399c325ee1dfb16c608209f15e97a5eb6",
@@ -92,13 +148,41 @@
       "titulo_completo": "A Phase 2b, Multicenter, Randomized, Double-blind, Placebo-controlled, Dose-ranging Study to Evaluate the Efficacy and Safety of JNJ-95597528 for the Treatment of Adult Participants with Inadequately [...]",
       "resumen": "A Study of JNJ-95597528 in Participants With Inadequately Controlled Moderate to Severe Asthma ( READY-BREATHE)",
       "enfermedad": "Inadequately Controlled Moderate to Severe Asthma",
-      "estado": "No iniciado",
+      "estado": "Reclutando",
       "fecha": "17/12/2026",
       "fecha_iso": "2026-12-17T09:00:00+00:00",
       "identificador": "2026-526262-24-00 [ 95597528ASH2001 ]",
       "fuente": "CTIS",
       "url": "https://reec.aemps.es/reec/public/list.html#est34769",
-      "descripcion": "<p><strong>Identificador:</strong> 2026-526262-24-00 [ 95597528ASH2001 ]</p><p><strong>Fecha de autorización:</strong> 17/12/2026</p><p><strong>Resumen:</strong> A Study of JNJ-95597528 in Participants With Inadequately Controlled Moderate to Severe Asthma ( READY-BREATHE)</p><p><strong>Enfermedad investigada:</strong> Inadequately Controlled Moderate to Severe Asthma</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34769\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+      "descripcion": "<p><strong>Identificador:</strong> 2026-526262-24-00 [ 95597528ASH2001 ]</p><p><strong>Fecha de autorización:</strong> 17/12/2026</p><p><strong>Resumen:</strong> A Study of JNJ-95597528 in Participants With Inadequately Controlled Moderate to Severe Asthma ( READY-BREATHE)</p><p><strong>Enfermedad investigada:</strong> Inadequately Controlled Moderate to Severe Asthma</p><p><strong>Estado:</strong> Reclutando</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34769\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
+    {
+      "id": "5fbad0fb23b91c584bdfd31cd1c7f7cb22b00e7f03d7d8af1fe1f93650081d21",
+      "titulo": "A Phase 2, Randomized, Double-Blind, Placebo-Controlled Trial to Evaluate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics and Clinical Efficacy of PX578 in Participants with POLG-Mediated[...]",
+      "titulo_completo": "A Phase 2, Randomized, Double-Blind, Placebo-Controlled Trial to Evaluate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics and Clinical Efficacy of PX578 in Participants with POLG-Mediated[...]",
+      "resumen": "A clinical trial of PX578 in people with POLG-mediated Primary Mitochondrial Disorders (also known as POLG disease).",
+      "enfermedad": "Polymerase gene (POLG)-mediated primary mitochondrial disorders (PMD)",
+      "estado": "No iniciado",
+      "fecha": "17/12/2026",
+      "fecha_iso": "2026-12-17T09:00:00+00:00",
+      "identificador": "2026-527111-42-00 [ PX578-201 ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34777",
+      "descripcion": "<p><strong>Identificador:</strong> 2026-527111-42-00 [ PX578-201 ]</p><p><strong>Fecha de autorización:</strong> 17/12/2026</p><p><strong>Resumen:</strong> A clinical trial of PX578 in people with POLG-mediated Primary Mitochondrial Disorders (also known as POLG disease).</p><p><strong>Enfermedad investigada:</strong> Polymerase gene (POLG)-mediated primary mitochondrial disorders (PMD)</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34777\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
+    {
+      "id": "2f8d0c506df4d6c7a9b86971b03f86076698bd1276214c413ea95ba5f67a34d4",
+      "titulo": "A Randomized, Multiregional, Open-Label Phase 3 Clinical Trial of ABBV-1480 Combined with Chemotherapy versus Pembrolizumab Combined with Chemotherapy for the First Line Treatment of Locally Advanced/[...]",
+      "titulo_completo": "A Randomized, Multiregional, Open-Label Phase 3 Clinical Trial of ABBV-1480 Combined with Chemotherapy versus Pembrolizumab Combined with Chemotherapy for the First Line Treatment of Locally Advanced/[...]",
+      "resumen": "A study to Assess Intravenous ABBV-1480 combined with Chemotherapy versus Pembrolizumab Combined with Chemotherapy for the First Line Treatment of Locally Advanced/Metastatic Non-Small Cell Lung Cance[...]",
+      "enfermedad": "Non Small Cell Lung Cancer",
+      "estado": "No iniciado",
+      "fecha": "17/12/2026",
+      "fecha_iso": "2026-12-17T09:00:00+00:00",
+      "identificador": "2026-526573-42-00 [ M26-509 ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34776",
+      "descripcion": "<p><strong>Identificador:</strong> 2026-526573-42-00 [ M26-509 ]</p><p><strong>Fecha de autorización:</strong> 17/12/2026</p><p><strong>Resumen:</strong> A study to Assess Intravenous ABBV-1480 combined with Chemotherapy versus Pembrolizumab Combined with Chemotherapy for the First Line Treatment of Locally Advanced/Metastatic Non-Small Cell Lung Cance[...]</p><p><strong>Enfermedad investigada:</strong> Non Small Cell Lung Cancer</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34776\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
       "id": "fe512741c71e41f515d84bf6b9d7dd2abf9b369558e9ab6d6befe6489c2fef6b",
@@ -127,6 +211,20 @@
       "fuente": "CTIS",
       "url": "https://reec.aemps.es/reec/public/list.html#est34760",
       "descripcion": "<p><strong>Identificador:</strong> 2026-527354-39-00 [ CMAS825G12203 ]</p><p><strong>Fecha de autorización:</strong> 17/12/2026</p><p><strong>Resumen:</strong> A clinical trial to learn more about the effects of MAS825 in people with VEXAS syndrome</p><p><strong>Enfermedad investigada:</strong> VEXAS (Vacuoles, E1 Enzyme, X-linked, Autoinflammatory, Somatic) Syndrome (VEXAS)</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34760\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
+    {
+      "id": "c18547b9ca0d604afeff115293a9098fb82f7467463b13d77d8fc0809ea9abb6",
+      "titulo": "A phase 2, open-label, single-arm study of ianalumab in addition to eltrombopag in pediatric patients with primary immune thrombocytopenia who had an insufficient response to or relapsed after first-l[...]",
+      "titulo_completo": "A phase 2, open-label, single-arm study of ianalumab in addition to eltrombopag in pediatric patients with primary immune thrombocytopenia who had an insufficient response to or relapsed after first-l[...]",
+      "resumen": "A clinical trial to learn more about the effects of ianalumab when given with eltrombopag in children with primary immune thrombocytopenia",
+      "enfermedad": "Primary immune thrombocytopenia (ITP)",
+      "estado": "No iniciado",
+      "fecha": "17/12/2026",
+      "fecha_iso": "2026-12-17T09:00:00+00:00",
+      "identificador": "2026-525995-25-00 [ CVAY736T12201 ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34772",
+      "descripcion": "<p><strong>Identificador:</strong> 2026-525995-25-00 [ CVAY736T12201 ]</p><p><strong>Fecha de autorización:</strong> 17/12/2026</p><p><strong>Resumen:</strong> A clinical trial to learn more about the effects of ianalumab when given with eltrombopag in children with primary immune thrombocytopenia</p><p><strong>Enfermedad investigada:</strong> Primary immune thrombocytopenia (ITP)</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34772\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
       "id": "3a6a635ad903c2d1f974236c62c6a534d65b61f4f91ecd4bdfc3b83f6c60bf1e",
@@ -204,13 +302,13 @@
       "titulo_completo": "MK-2870-01A Substudy: A Phase 1/2, Open-label Umbrella Substudy of MK-2870-U01 Master Protocol to Evaluate the Safety and Efficacy of Sacituzumab Tirumotecan (sac-TMT; MK-2870) Alone or in Combination[...]",
       "resumen": "A clinical trial of sacituzumab tirumotecan to treat prostate cancer (MK-2870-01A)",
       "enfermedad": "Metastatic Castration-Resistant Prostate Cancer/Androgen Pathway Modulator Refractory (mCRPC/APMR)",
-      "estado": "No iniciado",
+      "estado": "Reclutando",
       "fecha": "11/12/2026",
       "fecha_iso": "2026-12-11T09:00:00+00:00",
       "identificador": "2026-526240-13-00 [ MK-2870-01A ]",
       "fuente": "CTIS",
       "url": "https://reec.aemps.es/reec/public/list.html#est34751",
-      "descripcion": "<p><strong>Identificador:</strong> 2026-526240-13-00 [ MK-2870-01A ]</p><p><strong>Fecha de autorización:</strong> 11/12/2026</p><p><strong>Resumen:</strong> A clinical trial of sacituzumab tirumotecan to treat prostate cancer (MK-2870-01A)</p><p><strong>Enfermedad investigada:</strong> Metastatic Castration-Resistant Prostate Cancer/Androgen Pathway Modulator Refractory (mCRPC/APMR)</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34751\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+      "descripcion": "<p><strong>Identificador:</strong> 2026-526240-13-00 [ MK-2870-01A ]</p><p><strong>Fecha de autorización:</strong> 11/12/2026</p><p><strong>Resumen:</strong> A clinical trial of sacituzumab tirumotecan to treat prostate cancer (MK-2870-01A)</p><p><strong>Enfermedad investigada:</strong> Metastatic Castration-Resistant Prostate Cancer/Androgen Pathway Modulator Refractory (mCRPC/APMR)</p><p><strong>Estado:</strong> Reclutando</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34751\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
       "id": "84fa2880236b223e45cbad1e7386923549b93f197fb28e7d2df0726b45d558dc",
@@ -325,20 +423,6 @@
       "descripcion": "<p><strong>Identificador:</strong> 2026-525896-23-00 [ OV329-26-001 ]</p><p><strong>Fecha de autorización:</strong> 11/12/2026</p><p><strong>Enfermedad investigada:</strong> Focal epilepsy</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34759\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
-      "id": "690c69a1e8c92a39ce1323a312ed0d5893ad7a930cd10f0f39abf5bcfdb79b30",
-      "titulo": "A Phase IIIb, Single-Arm, Open-Label, Multicenter Study Evaluating the Treatment Adherence, Tolerability, and Patient-Reported Outcomes of Giredestrant in Patients with Estrogen Receptor-Positive, HER[...]",
-      "titulo_completo": "A Phase IIIb, Single-Arm, Open-Label, Multicenter Study Evaluating the Treatment Adherence, Tolerability, and Patient-Reported Outcomes of Giredestrant in Patients with Estrogen Receptor-Positive, HER[...]",
-      "resumen": "A Study to Learn How Well Patients with a Specific Type of Early Breast Cancer (Estrogen Receptor-Positive, HER2-Negative) Tolerate and Stay on Treatment with Giredestrant and How They Feel During Tre[...]",
-      "enfermedad": "Estrogen Receptor-Positive (ER+), HER2-Negative Early Breast Cancer",
-      "estado": "Reclutando",
-      "fecha": "11/12/2026",
-      "fecha_iso": "2026-12-11T09:00:00+00:00",
-      "identificador": "2026-526742-27-00 [ BO46775 ]",
-      "fuente": "CTIS",
-      "url": "https://reec.aemps.es/reec/public/list.html#est34752",
-      "descripcion": "<p><strong>Identificador:</strong> 2026-526742-27-00 [ BO46775 ]</p><p><strong>Fecha de autorización:</strong> 11/12/2026</p><p><strong>Resumen:</strong> A Study to Learn How Well Patients with a Specific Type of Early Breast Cancer (Estrogen Receptor-Positive, HER2-Negative) Tolerate and Stay on Treatment with Giredestrant and How They Feel During Tre[...]</p><p><strong>Enfermedad investigada:</strong> Estrogen Receptor-Positive (ER+), HER2-Negative Early Breast Cancer</p><p><strong>Estado:</strong> Reclutando</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34752\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
-    },
-    {
       "id": "d8b4792a08afbf2cfd2b1e96189e98971c5e91893b7a7aea15ee36b93bac13aa",
       "titulo": "A Phase 1b/2, Open-label Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Antitumor Activity of MK-2750 in Participants With Advanced Solid Tumors",
       "titulo_completo": "A Phase 1b/2, Open-label Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Antitumor Activity of MK-2750 in Participants With Advanced Solid Tumors",
@@ -351,6 +435,20 @@
       "fuente": "CTIS",
       "url": "https://reec.aemps.es/reec/public/list.html#est34758",
       "descripcion": "<p><strong>Identificador:</strong> 2025-524637-21-00 [ MK-2750-002 ]</p><p><strong>Fecha de autorización:</strong> 11/12/2026</p><p><strong>Resumen:</strong> A clinical trial of MK-2750 in participants with solid tumors (MK-2750-002)</p><p><strong>Enfermedad investigada:</strong> Oncology</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34758\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
+    {
+      "id": "690c69a1e8c92a39ce1323a312ed0d5893ad7a930cd10f0f39abf5bcfdb79b30",
+      "titulo": "A Phase IIIb, Single-Arm, Open-Label, Multicenter Study Evaluating the Treatment Adherence, Tolerability, and Patient-Reported Outcomes of Giredestrant in Patients with Estrogen Receptor-Positive, HER[...]",
+      "titulo_completo": "A Phase IIIb, Single-Arm, Open-Label, Multicenter Study Evaluating the Treatment Adherence, Tolerability, and Patient-Reported Outcomes of Giredestrant in Patients with Estrogen Receptor-Positive, HER[...]",
+      "resumen": "A Study to Learn How Well Patients with a Specific Type of Early Breast Cancer (Estrogen Receptor-Positive, HER2-Negative) Tolerate and Stay on Treatment with Giredestrant and How They Feel During Tre[...]",
+      "enfermedad": "Estrogen Receptor-Positive (ER+), HER2-Negative Early Breast Cancer",
+      "estado": "Reclutando",
+      "fecha": "11/12/2026",
+      "fecha_iso": "2026-12-11T09:00:00+00:00",
+      "identificador": "2026-526742-27-00 [ BO46775 ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34752",
+      "descripcion": "<p><strong>Identificador:</strong> 2026-526742-27-00 [ BO46775 ]</p><p><strong>Fecha de autorización:</strong> 11/12/2026</p><p><strong>Resumen:</strong> A Study to Learn How Well Patients with a Specific Type of Early Breast Cancer (Estrogen Receptor-Positive, HER2-Negative) Tolerate and Stay on Treatment with Giredestrant and How They Feel During Tre[...]</p><p><strong>Enfermedad investigada:</strong> Estrogen Receptor-Positive (ER+), HER2-Negative Early Breast Cancer</p><p><strong>Estado:</strong> Reclutando</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34752\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
       "id": "2cdd02d88bbe3a4ec5c7bec2d6ad600f9ec873ebd6f9435ac78833d521eaeb84",
@@ -409,34 +507,6 @@
       "descripcion": "<p><strong>Identificador:</strong> 2026-526684-37-00 [ CA46523 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Estudio para evaluar la eficacia y la seguridad del tratamiento de inducción con afimkibart en participantes con colitis ulcerosa activa de moderada a grave</p><p><strong>Enfermedad investigada:</strong> Colitis ulcerosa (CU) activa de moderada a grave</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34726\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
-      "id": "2b58e0f06826e9254eac1eeffe5fa7a844a6bd181de49e42c0dcfc16e52cd898",
-      "titulo": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Ensifentrine (MK-5884) Versus Placebo for the Prevention of COPD Exacerbations in Adults with a His[...]",
-      "titulo_completo": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Ensifentrine (MK-5884) Versus Placebo for the Prevention of COPD Exacerbations in Adults with a His[...]",
-      "resumen": "A clinical trial of ensifentrine with standard treatment in participants with COPD (MK-5884-031)",
-      "enfermedad": "Chronic Obstructive Pulmonary Disease (COPD) encompasses a group of lung diseases, primarily chronic bronchitis and emphysema, characterized by mucus production, airway remodeling, and progressive air[...]",
-      "estado": "No iniciado",
-      "fecha": "01/12/2026",
-      "fecha_iso": "2026-12-01T09:00:00+00:00",
-      "identificador": "2026-526255-61-00 [ MK-5884-031 ]",
-      "fuente": "CTIS",
-      "url": "https://reec.aemps.es/reec/public/list.html#est34741",
-      "descripcion": "<p><strong>Identificador:</strong> 2026-526255-61-00 [ MK-5884-031 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> A clinical trial of ensifentrine with standard treatment in participants with COPD (MK-5884-031)</p><p><strong>Enfermedad investigada:</strong> Chronic Obstructive Pulmonary Disease (COPD) encompasses a group of lung diseases, primarily chronic bronchitis and emphysema, characterized by mucus production, airway remodeling, and progressive air[...]</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34741\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
-    },
-    {
-      "id": "4ef57b15ecd6327b111c6b018876ae6a464c5fa3a1657403d34038bd67476cc0",
-      "titulo": "Estudio, abierto, aleatorizado, multicéntrico, de fase 3 para evaluar Mocertatug Rezetecan con o sin Bevacizumab comparado con observación activa con o sin Bevacizumab como tratamiento de mantenimient[...]",
-      "titulo_completo": "Estudio, abierto, aleatorizado, multicéntrico, de fase 3 para evaluar Mocertatug Rezetecan con o sin Bevacizumab comparado con observación activa con o sin Bevacizumab como tratamiento de mantenimient[...]",
-      "resumen": "Tratamiento de mantenimiento con Mo-Rez en cáncer de ovario no HRd de 1L",
-      "enfermedad": "cáncer de ovario",
-      "estado": "No iniciado",
-      "fecha": "01/12/2026",
-      "fecha_iso": "2026-12-01T09:00:00+00:00",
-      "identificador": "2025-523365-13-00 [ 224037 ]",
-      "fuente": "CTIS",
-      "url": "https://reec.aemps.es/reec/public/list.html#est34729",
-      "descripcion": "<p><strong>Identificador:</strong> 2025-523365-13-00 [ 224037 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Tratamiento de mantenimiento con Mo-Rez en cáncer de ovario no HRd de 1L</p><p><strong>Enfermedad investigada:</strong> cáncer de ovario</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34729\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
-    },
-    {
       "id": "eb3b6cb8279d49e759f5b9667659d584f5e1e501d93c6c959ad9219d11f78744",
       "titulo": "A Phase2b, Randomized, Doubleblind, Placebocontrolled, Parallelgroup Study to Assess the Efficacy and Safety of Obicetrapib in Participants with Preclinical Alzheimer's Disease (SPINOZA trial)",
       "titulo_completo": "A Phase2b, Randomized, Doubleblind, Placebocontrolled, Parallelgroup Study to Assess the Efficacy and Safety of Obicetrapib in Participants with Preclinical Alzheimer's Disease (SPINOZA trial)",
@@ -449,20 +519,6 @@
       "fuente": "CTIS",
       "url": "https://reec.aemps.es/reec/public/list.html#est34740",
       "descripcion": "<p><strong>Identificador:</strong> 2026-526902-34-00 [ TA-8995-AD-2 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> A Trial of Obicetrapib in Participants With Preclinical Alzheimers Disease</p><p><strong>Enfermedad investigada:</strong> Participants With Preclinical Alzheimer&#x27;s Disease</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34740\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
-    },
-    {
-      "id": "268bef7301eb667ed3b63c86f21b2829e10924335f303634b84c0ed1b426a164",
-      "titulo": "Estudio abierto para evaluar la seguridad a largo plazo de JNT-517 en participantes con fenilcetonuria (PKU)",
-      "titulo_completo": "Estudio abierto para evaluar la seguridad a largo plazo de JNT-517 en participantes con fenilcetonuria (PKU)",
-      "resumen": "Estudio a largo plazo de JNT-517 en participantes con fenilcetonuria",
-      "enfermedad": "fenilcetonuria",
-      "estado": "No iniciado",
-      "fecha": "01/12/2026",
-      "fecha_iso": "2026-12-01T09:00:00+00:00",
-      "identificador": "2025-524753-13-00 [ JNT517-501 ]",
-      "fuente": "CTIS",
-      "url": "https://reec.aemps.es/reec/public/list.html#est34728",
-      "descripcion": "<p><strong>Identificador:</strong> 2025-524753-13-00 [ JNT517-501 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Estudio a largo plazo de JNT-517 en participantes con fenilcetonuria</p><p><strong>Enfermedad investigada:</strong> fenilcetonuria</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34728\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
       "id": "8469909787e206c0e3c44ccb314395cf07b80ca107cc4a1b1d63ff19abc53e87",
@@ -479,6 +535,34 @@
       "descripcion": "<p><strong>Identificador:</strong> 2026-526712-36-00 [ MHB018A-P-305 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> ¿¿Tratamiento de la Enfermedad Ocular Tiroidea Crónica con MHB018A en un Estudio Aleatorizado, Controlado con Placebo.¿</p><p><strong>Enfermedad investigada:</strong> Enfermedad ocular tiroidea crónica de moderada a grave</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34727\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
+      "id": "268bef7301eb667ed3b63c86f21b2829e10924335f303634b84c0ed1b426a164",
+      "titulo": "Estudio abierto para evaluar la seguridad a largo plazo de JNT-517 en participantes con fenilcetonuria (PKU)",
+      "titulo_completo": "Estudio abierto para evaluar la seguridad a largo plazo de JNT-517 en participantes con fenilcetonuria (PKU)",
+      "resumen": "Estudio a largo plazo de JNT-517 en participantes con fenilcetonuria",
+      "enfermedad": "fenilcetonuria",
+      "estado": "No iniciado",
+      "fecha": "01/12/2026",
+      "fecha_iso": "2026-12-01T09:00:00+00:00",
+      "identificador": "2025-524753-13-00 [ JNT517-501 ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34728",
+      "descripcion": "<p><strong>Identificador:</strong> 2025-524753-13-00 [ JNT517-501 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Estudio a largo plazo de JNT-517 en participantes con fenilcetonuria</p><p><strong>Enfermedad investigada:</strong> fenilcetonuria</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34728\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
+    {
+      "id": "4ef57b15ecd6327b111c6b018876ae6a464c5fa3a1657403d34038bd67476cc0",
+      "titulo": "Estudio, abierto, aleatorizado, multicéntrico, de fase 3 para evaluar Mocertatug Rezetecan con o sin Bevacizumab comparado con observación activa con o sin Bevacizumab como tratamiento de mantenimient[...]",
+      "titulo_completo": "Estudio, abierto, aleatorizado, multicéntrico, de fase 3 para evaluar Mocertatug Rezetecan con o sin Bevacizumab comparado con observación activa con o sin Bevacizumab como tratamiento de mantenimient[...]",
+      "resumen": "Tratamiento de mantenimiento con Mo-Rez en cáncer de ovario no HRd de 1L",
+      "enfermedad": "cáncer de ovario",
+      "estado": "No iniciado",
+      "fecha": "01/12/2026",
+      "fecha_iso": "2026-12-01T09:00:00+00:00",
+      "identificador": "2025-523365-13-00 [ 224037 ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34729",
+      "descripcion": "<p><strong>Identificador:</strong> 2025-523365-13-00 [ 224037 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Tratamiento de mantenimiento con Mo-Rez en cáncer de ovario no HRd de 1L</p><p><strong>Enfermedad investigada:</strong> cáncer de ovario</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34729\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
+    {
       "id": "f4f91f9b9ff86b947fc0429b1d97129f56bb0ddf564989af2b31505d3b8af766",
       "titulo": "PK Study comparing AMDB12 to Keytruda® in Melanoma",
       "titulo_completo": "PK Study comparing AMDB12 to Keytruda® in Melanoma",
@@ -493,18 +577,18 @@
       "descripcion": "<p><strong>Identificador:</strong> 2026-526405-15-00 [ AMDB1226031 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Resected stage IIB, IIC, or III melanoma</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34742\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
-      "id": "005985ef4df9826d0af1d6c52931b3f3cb47140d8f78ec2915e27f52304460f5",
-      "titulo": "A Phase Ib/II, Open-label, Multi-centre, Platform Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy of Multiple Anti-Cancer Agents in Metastatic Pr[...]",
-      "titulo_completo": "A Phase Ib/II, Open-label, Multi-centre, Platform Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy of Multiple Anti-Cancer Agents in Metastatic Pr[...]",
-      "resumen": "A Phase Ib/II, Open-label, Multi-centre, Platform Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy of Multiple Anti-Cancer Agents in Metastatic Pr[...]",
-      "enfermedad": "Metastatic Prostate Cancer",
+      "id": "2b58e0f06826e9254eac1eeffe5fa7a844a6bd181de49e42c0dcfc16e52cd898",
+      "titulo": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Ensifentrine (MK-5884) Versus Placebo for the Prevention of COPD Exacerbations in Adults with a His[...]",
+      "titulo_completo": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Ensifentrine (MK-5884) Versus Placebo for the Prevention of COPD Exacerbations in Adults with a His[...]",
+      "resumen": "A clinical trial of ensifentrine with standard treatment in participants with COPD (MK-5884-031)",
+      "enfermedad": "Chronic Obstructive Pulmonary Disease (COPD) encompasses a group of lung diseases, primarily chronic bronchitis and emphysema, characterized by mucus production, airway remodeling, and progressive air[...]",
       "estado": "No iniciado",
       "fecha": "01/12/2026",
       "fecha_iso": "2026-12-01T09:00:00+00:00",
-      "identificador": "2025-524920-23-00 [ D7642C00001 ]",
+      "identificador": "2026-526255-61-00 [ MK-5884-031 ]",
       "fuente": "CTIS",
-      "url": "https://reec.aemps.es/reec/public/list.html#est34736",
-      "descripcion": "<p><strong>Identificador:</strong> 2025-524920-23-00 [ D7642C00001 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Enfermedad investigada:</strong> Metastatic Prostate Cancer</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34736\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+      "url": "https://reec.aemps.es/reec/public/list.html#est34741",
+      "descripcion": "<p><strong>Identificador:</strong> 2026-526255-61-00 [ MK-5884-031 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> A clinical trial of ensifentrine with standard treatment in participants with COPD (MK-5884-031)</p><p><strong>Enfermedad investigada:</strong> Chronic Obstructive Pulmonary Disease (COPD) encompasses a group of lung diseases, primarily chronic bronchitis and emphysema, characterized by mucus production, airway remodeling, and progressive air[...]</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34741\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
       "id": "6021515e84ad4ab20d6d93b6c9e79d9ae05f785e519ced3672c960d457438982",
@@ -535,18 +619,18 @@
       "descripcion": "<p><strong>Identificador:</strong> 2026-526287-21-00 [ ROV-QUAR-2025-01 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Schizophrenia</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34739\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
-      "id": "25e4ef2ad143d344214f1517e32ee64ad6845dfb798a2f902ab6574a588ef24f",
-      "titulo": "Ensayo Abierto De Fase 3 De Prolongación A Largo Plazo Para Evaluar La Seguridad, La Tolerabilidad Y La Eficacia Del Tratamiento Con Pegtibatinasa En Participantes Con Homocistinuria (HCU) Clásica Deb[...]",
-      "titulo_completo": "Ensayo Abierto De Fase 3 De Prolongación A Largo Plazo Para Evaluar La Seguridad, La Tolerabilidad Y La Eficacia Del Tratamiento Con Pegtibatinasa En Participantes Con Homocistinuria (HCU) Clásica Deb[...]",
-      "resumen": "Estudio de fase III de prolongación a largo plazo (LTE), abierto y con un solo grupo para evaluar la seguridad y la eficacia a largo plazo del tratamiento con pegtibatinasa en participantes ¿5 y ¿65 a[...]",
-      "enfermedad": "Homocistinuria clásica",
+      "id": "005985ef4df9826d0af1d6c52931b3f3cb47140d8f78ec2915e27f52304460f5",
+      "titulo": "A Phase Ib/II, Open-label, Multi-centre, Platform Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy of Multiple Anti-Cancer Agents in Metastatic Pr[...]",
+      "titulo_completo": "A Phase Ib/II, Open-label, Multi-centre, Platform Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy of Multiple Anti-Cancer Agents in Metastatic Pr[...]",
+      "resumen": "A Phase Ib/II, Open-label, Multi-centre, Platform Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy of Multiple Anti-Cancer Agents in Metastatic Pr[...]",
+      "enfermedad": "Metastatic Prostate Cancer",
       "estado": "No iniciado",
       "fecha": "01/12/2026",
       "fecha_iso": "2026-12-01T09:00:00+00:00",
-      "identificador": "2023-504136-18-00 [ TVTX-TVT058-302 ]",
+      "identificador": "2025-524920-23-00 [ D7642C00001 ]",
       "fuente": "CTIS",
-      "url": "https://reec.aemps.es/reec/public/list.html#est34731",
-      "descripcion": "<p><strong>Identificador:</strong> 2023-504136-18-00 [ TVTX-TVT058-302 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Estudio de fase III de prolongación a largo plazo (LTE), abierto y con un solo grupo para evaluar la seguridad y la eficacia a largo plazo del tratamiento con pegtibatinasa en participantes ¿5 y ¿65 a[...]</p><p><strong>Enfermedad investigada:</strong> Homocistinuria clásica</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34731\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+      "url": "https://reec.aemps.es/reec/public/list.html#est34736",
+      "descripcion": "<p><strong>Identificador:</strong> 2025-524920-23-00 [ D7642C00001 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Enfermedad investigada:</strong> Metastatic Prostate Cancer</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34736\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
       "id": "70eb521bf8642a3e1b90404f6c92680a9c37794bc7f18facc7992d6ca6873cfe",
@@ -563,18 +647,18 @@
       "descripcion": "<p><strong>Identificador:</strong> 2026-525379-20-00 [ DCC-3009-01-001 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> A master protocol to evaluate DCC-3009 in gastrointestinal stromal tumor (GIST) (Module A)</p><p><strong>Enfermedad investigada:</strong> Gastrointestinal Stromal Tumour</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34734\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
-      "id": "0e12cda1ab328ea729dba9c92729c22b7c147b34702f162341016a0486401846",
-      "titulo": "J4M-MC-PWMP: Protocolo maestro para un ensayo clínico aleatorizado, controlado y en plataforma para investigar la eficacia y la seguridad de intervenciones para el control crónico del peso en particip[...]",
-      "titulo_completo": "J4M-MC-PWMP: Protocolo maestro para un ensayo clínico aleatorizado, controlado y en plataforma para investigar la eficacia y la seguridad de intervenciones para el control crónico del peso en particip[...]",
-      "resumen": "Un ensayo en plataforma para participantes pediátricos con obesidad o sobrepeso Eficacia, seguridad y farmacocinética de la tirzepatida una vez a la semana frente a placebo en participantes pediátric[...]",
-      "enfermedad": "obesidad, sobrepeso",
+      "id": "25e4ef2ad143d344214f1517e32ee64ad6845dfb798a2f902ab6574a588ef24f",
+      "titulo": "Ensayo Abierto De Fase 3 De Prolongación A Largo Plazo Para Evaluar La Seguridad, La Tolerabilidad Y La Eficacia Del Tratamiento Con Pegtibatinasa En Participantes Con Homocistinuria (HCU) Clásica Deb[...]",
+      "titulo_completo": "Ensayo Abierto De Fase 3 De Prolongación A Largo Plazo Para Evaluar La Seguridad, La Tolerabilidad Y La Eficacia Del Tratamiento Con Pegtibatinasa En Participantes Con Homocistinuria (HCU) Clásica Deb[...]",
+      "resumen": "Estudio de fase III de prolongación a largo plazo (LTE), abierto y con un solo grupo para evaluar la seguridad y la eficacia a largo plazo del tratamiento con pegtibatinasa en participantes ¿5 y ¿65 a[...]",
+      "enfermedad": "Homocistinuria clásica",
       "estado": "No iniciado",
       "fecha": "01/12/2026",
       "fecha_iso": "2026-12-01T09:00:00+00:00",
-      "identificador": "2025-522020-27-00 [ JAM-MC-PWMP, -PW02 ]",
+      "identificador": "2023-504136-18-00 [ TVTX-TVT058-302 ]",
       "fuente": "CTIS",
-      "url": "https://reec.aemps.es/reec/public/list.html#est34732",
-      "descripcion": "<p><strong>Identificador:</strong> 2025-522020-27-00 [ JAM-MC-PWMP, -PW02 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Un ensayo en plataforma para participantes pediátricos con obesidad o sobrepeso Eficacia, seguridad y farmacocinética de la tirzepatida una vez a la semana frente a placebo en participantes pediátric[...]</p><p><strong>Enfermedad investigada:</strong> obesidad, sobrepeso</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34732\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+      "url": "https://reec.aemps.es/reec/public/list.html#est34731",
+      "descripcion": "<p><strong>Identificador:</strong> 2023-504136-18-00 [ TVTX-TVT058-302 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Estudio de fase III de prolongación a largo plazo (LTE), abierto y con un solo grupo para evaluar la seguridad y la eficacia a largo plazo del tratamiento con pegtibatinasa en participantes ¿5 y ¿65 a[...]</p><p><strong>Enfermedad investigada:</strong> Homocistinuria clásica</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34731\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
       "id": "49a8295fe5b3fcc4a992bc018516827ed724ec5c4d3a4befbf0915a28782ba66",
@@ -591,18 +675,32 @@
       "descripcion": "<p><strong>Identificador:</strong> 2026-526506-33-00 [ 224014 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> ALARMONY. Phase 2 COPD with GSK3862995B and GSK5784283.</p><p><strong>Enfermedad investigada:</strong> Pulmonary Disease, Chronic Obstructive</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34738\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
+      "id": "0e12cda1ab328ea729dba9c92729c22b7c147b34702f162341016a0486401846",
+      "titulo": "J4M-MC-PWMP: Protocolo maestro para un ensayo clínico aleatorizado, controlado y en plataforma para investigar la eficacia y la seguridad de intervenciones para el control crónico del peso en particip[...]",
+      "titulo_completo": "J4M-MC-PWMP: Protocolo maestro para un ensayo clínico aleatorizado, controlado y en plataforma para investigar la eficacia y la seguridad de intervenciones para el control crónico del peso en particip[...]",
+      "resumen": "Un ensayo en plataforma para participantes pediátricos con obesidad o sobrepeso Eficacia, seguridad y farmacocinética de la tirzepatida una vez a la semana frente a placebo en participantes pediátric[...]",
+      "enfermedad": "obesidad, sobrepeso",
+      "estado": "No iniciado",
+      "fecha": "01/12/2026",
+      "fecha_iso": "2026-12-01T09:00:00+00:00",
+      "identificador": "2025-522020-27-00 [ JAM-MC-PWMP, -PW02 ]",
+      "fuente": "CTIS",
+      "url": "https://reec.aemps.es/reec/public/list.html#est34732",
+      "descripcion": "<p><strong>Identificador:</strong> 2025-522020-27-00 [ JAM-MC-PWMP, -PW02 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> Un ensayo en plataforma para participantes pediátricos con obesidad o sobrepeso Eficacia, seguridad y farmacocinética de la tirzepatida una vez a la semana frente a placebo en participantes pediátric[...]</p><p><strong>Enfermedad investigada:</strong> obesidad, sobrepeso</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34732\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+    },
+    {
       "id": "6b59aa141b6bd320a08d4a1d04a3354a9bfe0f303eba19eea484e9a8ee71545f",
       "titulo": "A Phase 3 Study Evaluating Sacituzumab Tirumotecan Plus Subcutaneous Pembrolizumab and Berahyaluronidase alfa (MK-3475A) as Induction Therapy, Followed by Local Therapy With Chemoradiation and MK-3475[...]",
       "titulo_completo": "A Phase 3 Study Evaluating Sacituzumab Tirumotecan Plus Subcutaneous Pembrolizumab and Berahyaluronidase alfa (MK-3475A) as Induction Therapy, Followed by Local Therapy With Chemoradiation and MK-3475[...]",
       "resumen": "A clinical trial of sacituzumab tirumotecan (sac-TMT) and pembrolizumab in participants with bladder cancer (MK-2870-055)",
       "enfermedad": "Individuals with MIBC (T2-T4aN0-N1M0) who are deemed eligible for CRT and elect bladder preservation",
-      "estado": "No iniciado",
+      "estado": "Reclutando",
       "fecha": "01/12/2026",
       "fecha_iso": "2026-12-01T09:00:00+00:00",
       "identificador": "2026-526407-30-00 [ MK-2870-055 ]",
       "fuente": "CTIS",
       "url": "https://reec.aemps.es/reec/public/list.html#est34730",
-      "descripcion": "<p><strong>Identificador:</strong> 2026-526407-30-00 [ MK-2870-055 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> A clinical trial of sacituzumab tirumotecan (sac-TMT) and pembrolizumab in participants with bladder cancer (MK-2870-055)</p><p><strong>Enfermedad investigada:</strong> Individuals with MIBC (T2-T4aN0-N1M0) who are deemed eligible for CRT and elect bladder preservation</p><p><strong>Estado:</strong> No iniciado</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34730\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
+      "descripcion": "<p><strong>Identificador:</strong> 2026-526407-30-00 [ MK-2870-055 ]</p><p><strong>Fecha de autorización:</strong> 01/12/2026</p><p><strong>Resumen:</strong> A clinical trial of sacituzumab tirumotecan (sac-TMT) and pembrolizumab in participants with bladder cancer (MK-2870-055)</p><p><strong>Enfermedad investigada:</strong> Individuals with MIBC (T2-T4aN0-N1M0) who are deemed eligible for CRT and elect bladder preservation</p><p><strong>Estado:</strong> Reclutando</p><p><strong>Procedencia:</strong> CTIS</p><p><a href=\"https://reec.aemps.es/reec/public/list.html#est34730\">Consultar en el Registro Español de Estudios Clínicos</a></p>"
     },
     {
       "id": "74b49562ed983d6ae9352947d0c14d6c6627d0f951779bb75d5c3781499304f5",
